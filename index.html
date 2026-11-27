@@ -58,9 +58,10 @@
 </head>
 <body>
 
-  <!-- Top Announcement Bar (Standardized Timings) -->
+  <!-- Top Announcement Bar (Standardized Timings + Mobile 2 Moving Lines Ticker) -->
   <aside class="top-bar" aria-label="Clinic Timing and Contact Info">
-    <div class="container top-bar-content">
+    <!-- Desktop Static View -->
+    <div class="container top-bar-content top-bar-desktop">
       <div class="top-bar-left">
         <span class="top-bar-item">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -76,6 +77,57 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
           <span>Mon &ndash; Sat: 10:00 AM &ndash; 1:00 PM &amp; 4:30 PM &ndash; 8:00 PM | Sun: Closed / By Prior Appointment</span>
         </span>
+      </div>
+    </div>
+
+    <!-- Phone Screen View: 2 Moving Lines (Smooth Continuous Infinite Ticker) -->
+    <div class="top-bar-mobile-ticker">
+      <!-- Line 1: Address & Timings (Moving Left) -->
+      <div class="ticker-line ticker-line-1">
+        <div class="ticker-track track-left">
+          <div class="ticker-content">
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Jain Diwaker Gali, Near Balaji Polytechnic College, Debari, Udaipur</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Mon &ndash; Sat: 10:00 AM &ndash; 1:00 PM &amp; 4:30 PM &ndash; 8:00 PM</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Sun: Closed / By Prior Appointment</span>
+            <span class="ticker-divider">&bull;</span>
+          </div>
+          <div class="ticker-content">
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Jain Diwaker Gali, Near Balaji Polytechnic College, Debari, Udaipur</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Mon &ndash; Sat: 10:00 AM &ndash; 1:00 PM &amp; 4:30 PM &ndash; 8:00 PM</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Sun: Closed / By Prior Appointment</span>
+            <span class="ticker-divider">&bull;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Line 2: Helpline, Doctor & Clinic (Moving Right) -->
+      <div class="ticker-line ticker-line-2">
+        <div class="ticker-track track-right">
+          <div class="ticker-content">
+            <a href="tel:8619106758" class="ticker-item ticker-highlight"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Helpline: +91 8619106758</a>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg> Dr. Manisha Patel (BHMS) &bull; 4+ Years Experience</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path><circle cx="12" cy="12" r="10"></circle></svg> Advance Homeopathic Clinic</span>
+            <span class="ticker-divider">&bull;</span>
+            <a href="https://wa.me/918619106758" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-whatsapp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.43 0-2.82-.37-4.04-1.08l-.29-.17-3.12.82.83-3.04-.19-.3a8.21 8.21 0 0 1-1.26-4.46c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.61c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.11-.23-.17-.48-.3z"/></svg> WhatsApp: +91 8619106758</a>
+            <span class="ticker-divider">&bull;</span>
+          </div>
+          <div class="ticker-content">
+            <a href="tel:8619106758" class="ticker-item ticker-highlight"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Helpline: +91 8619106758</a>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg> Dr. Manisha Patel (BHMS) &bull; 4+ Years Experience</span>
+            <span class="ticker-divider">&bull;</span>
+            <span class="ticker-item"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path><circle cx="12" cy="12" r="10"></circle></svg> Advance Homeopathic Clinic</span>
+            <span class="ticker-divider">&bull;</span>
+            <a href="https://wa.me/918619106758" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-whatsapp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.43 0-2.82-.37-4.04-1.08l-.29-.17-3.12.82.83-3.04-.19-.3a8.21 8.21 0 0 1-1.26-4.46c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.61c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.11-.23-.17-.48-.3z"/></svg> WhatsApp: +91 8619106758</a>
+            <span class="ticker-divider">&bull;</span>
+          </div>
+        </div>
       </div>
     </div>
   </aside>
@@ -104,10 +156,12 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+        <a href="appointment.html" class="btn btn-primary btn-sm"><span class="btn-text-desktop">Book Appointment</span><span class="btn-text-mobile">Book</span></a>
         <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
-          <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
       </div>
